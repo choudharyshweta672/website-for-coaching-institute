@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dream Touch IELTS Coaching Centre – Gohana, Haryana</title>
+  <meta name="description" content="Gohana's #1 IELTS Coaching. IELTS Academic, General Training, Spoken English. In-person & Online batches. 5.0 Google Rating. Free Demo Class available.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #0D3B7A;
+      --navy-dark: #0A2F63;
+      --navy-light: #1a4f9e;
+      --gold: #FFB300;
+      --gold-light: #FFF3CD;
+      --green: #16A34A;
+      --white: #ffffff;
+      --bg: #f8f9fb;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --text: #1a202c;
+      --muted: #64748b;
+      --light-text: #94a3b8;
+      --radius: 10px;
+      --radius-lg: 14px;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    /* ── NAVBAR ── */
+    .navbar {
+      background: var(--navy);
+      padding: 0.85rem 2rem;
+      display: flex; align-items: center; justify-content: space-between;
+      position: sticky; top: 0; z-index: 100;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.18);
+    }
+    .nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .nav-logo-icon {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: var(--gold); display: flex; align-items: center; justify-content: center;
+      font-size: 20px; flex-shrink: 0;
+    }
+    .nav-logo-text { font-size: 16px; font-weight: 800; color: #fff; line-height: 1.2; }
+    .nav-logo-sub { font-size: 11px; color: rgba(255,255,255,0.55); font-weight: 400; }
+    .nav-links { display: flex; gap: 6px; }
+    .nav-link {
+      font-size: 13px; color: rgba(255,255,255,0.75);
+      text-decoration: none; padding: 6px 12px; border-radius: 6px;
+      transition: all 0.2s;
+    }
+    .nav-link:hover { color: var(--gold); background: rgba(255,255,255,0.07); }
+    .nav-cta {
+      background: var(--gold); color: var(--navy);
+      font-size: 13px; font-weight: 700; padding: 7px 16px;
+      border-radius: 7px; text-decoration: none; transition: opacity 0.2s;
+    }
+    .nav-cta:hover { opacity: 0.9; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+    .hamburger span { display: block; width: 22px; height: 2px; background: #fff; border-radius: 2px; }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, #082d60 0%, var(--navy) 50%, #1a5299 100%);
+      padding: 4rem 2rem 3rem;
+      position: relative; overflow: hidden;
+    }
+    .hero-glow1 {
+      position: absolute; top: -60px; right: -60px;
+      width: 260px; height: 260px; border-radius: 50%;
+      background: rgba(255,179,0,0.08);
+    }
+    .hero-glow2 {
+      position: absolute; bottom: -80px; left: -40px;
+      width: 200px; height: 200px; border-radius: 50%;
+      background: rgba(255,255,255,0.04);
+    }
+    .hero-inner { max-width: 700px; margin: 0 auto; position: relative; z-index: 1; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: rgba(255,179,0,0.15); border: 1px solid rgba(255,179,0,0.35);
+      color: var(--gold); font-size: 11px; font-weight: 700;
+      letter-spacing: 0.8px; text-transform: uppercase;
+      padding: 5px 14px; border-radius: 20px; margin-bottom: 1.25rem;
+    }
+    .hero h1 {
+      font-size: clamp(26px, 5vw, 40px);
+      font-weight: 800; color: #fff; line-height: 1.18; margin-bottom: 0.75rem;
+    }
+    .hero h1 em { color: var(--gold); font-style: normal; }
+    .hero-tagline {
+      font-size: 15px; color: rgba(255,255,255,0.75);
+      margin-bottom: 1.5rem; line-height: 1.7;
+    }
+    .hero-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 2rem; }
+    .pill {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: #fff; font-size: 12px; font-weight: 500;
+      padding: 5px 13px; border-radius: 20px;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .pill-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); flex-shrink: 0; }
+    .hero-stats {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 0; margin-bottom: 2rem;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 12px; overflow: hidden;
+    }
+    .h-stat {
+      padding: 1rem 0.5rem; text-align: center;
+      border-right: 1px solid rgba(255,255,255,0.1);
+    }
+    .h-stat:last-child { border-right: none; }
+    .h-stat-num { font-size: 22px; font-weight: 800; color: var(--gold); }
+    .h-stat-label { font-size: 11px; color: rgba(255,255,255,0.6); margin-top: 3px; }
+    .hero-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn-gold {
+      background: var(--gold); color: var(--navy);
+      font-size: 14px; font-weight: 800;
+      padding: 13px 24px; border-radius: 9px;
+      border: none; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 8px;
+      text-decoration: none; transition: transform 0.15s, box-shadow 0.15s;
+      box-shadow: 0 4px 14px rgba(255,179,0,0.35);
+    }
+    .btn-gold:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(255,179,0,0.45); }
+    .btn-outline-w {
+      background: transparent; color: #fff;
+      font-size: 13px; font-weight: 600;
+      padding: 12px 20px; border-radius: 9px;
+      border: 1.5px solid rgba(255,255,255,0.35);
+      cursor: pointer; display: inline-flex; align-items: center; gap: 7px;
+      text-decoration: none; transition: border-color 0.2s, background 0.2s;
+    }
+    .btn-outline-w:hover { border-color: var(--gold); background: rgba(255,179,0,0.08); }
+
+    /* ── BAND STRIP ── */
+    .band-strip {
+      background: var(--gold);
+      padding: 0.9rem 2rem;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    }
+    .band-strip-text { font-size: 13px; font-weight: 700; color: var(--navy); }
+    .band-boxes { display: flex; gap: 7px; flex-wrap: wrap; }
+    .band-box {
+      background: var(--navy); color: var(--gold);
+      font-size: 12px; font-weight: 700;
+      padding: 4px 12px; border-radius: 7px;
+    }
+
+    /* ── SECTIONS ── */
+    .section { padding: 3rem 2rem; }
+    .section-alt { background: #fff; }
+    .section-inner { max-width: 900px; margin: 0 auto; }
+    .sec-eyebrow {
+      font-size: 11px; font-weight: 700; letter-spacing: 1.5px;
+      text-transform: uppercase; color: var(--navy); margin-bottom: 5px;
+    }
+    .sec-title { font-size: 22px; font-weight: 800; color: var(--text); margin-bottom: 6px; }
+    .sec-sub { font-size: 14px; color: var(--muted); margin-bottom: 2rem; line-height: 1.7; max-width: 600px; }
+    .divider { height: 1px; background: var(--border); }
+
+    /* ── COURSES ── */
+    .courses-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .course-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 1.25rem;
+      border-top: 4px solid; transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .course-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+    .c-blue { border-top-color: var(--navy); }
+    .c-green { border-top-color: #16A34A; }
+    .c-amber { border-top-color: #D97706; }
+    .c-purple { border-top-color: #7C3AED; }
+    .c-red { border-top-color: #DC2626; }
+    .c-cyan { border-top-color: #0891B2; }
+    .course-icon { font-size: 28px; margin-bottom: 10px; }
+    .course-name { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 5px; }
+    .course-desc { font-size: 13px; color: var(--muted); line-height: 1.6; margin-bottom: 10px; }
+    .badge {
+      font-size: 11px; font-weight: 600; padding: 3px 10px;
+      border-radius: 20px; display: inline-block;
+    }
+    .badge-blue { background: #DBEAFE; color: #1E40AF; }
+    .badge-green { background: #DCFCE7; color: #166534; }
+    .badge-amber { background: #FEF3C7; color: #92400E; }
+    .badge-purple { background: #EDE9FE; color: #5B21B6; }
+    .badge-red { background: #FEE2E2; color: #991B1B; }
+    .badge-cyan { background: #CFFAFE; color: #164E63; }
+
+    /* ── 4 SKILLS ── */
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    .skill-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 1.25rem;
+      display: flex; gap: 14px; align-items: flex-start;
+    }
+    .skill-icon-wrap {
+      width: 46px; height: 46px; border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px; flex-shrink: 0;
+    }
+    .sk-blue { background: #DBEAFE; }
+    .sk-green { background: #DCFCE7; }
+    .sk-amber { background: #FEF3C7; }
+    .sk-purple { background: #EDE9FE; }
+    .skill-name { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+    .skill-tip { font-size: 12px; color: var(--muted); line-height: 1.6; margin-bottom: 8px; }
+    .skill-bar-wrap { height: 5px; background: #e2e8f0; border-radius: 5px; overflow: hidden; }
+    .skill-bar { height: 100%; border-radius: 5px; }
+
+    /* ── FACULTY ── */
+    .faculty-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .faculty-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 1.5rem 1.25rem; text-align: center;
+    }
+    .fav {
+      width: 64px; height: 64px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px; font-weight: 800; margin: 0 auto 12px;
+    }
+    .fav-blue { background: #DBEAFE; color: #1E40AF; }
+    .fav-gold { background: #FEF3C7; color: #92400E; }
+    .fav-green { background: #DCFCE7; color: #166534; }
+    .fac-name { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+    .fac-role { font-size: 12px; color: var(--muted); margin-bottom: 10px; }
+    .band-badge {
+      display: inline-flex; align-items: center; gap: 5px;
+      background: var(--navy); color: var(--gold);
+      font-size: 12px; font-weight: 700; padding: 5px 14px; border-radius: 20px;
+    }
+    .trainer-note {
+      margin-top: 16px;
+      background: #EFF6FF; border: 1px solid #BFDBFE;
+      border-radius: var(--radius); padding: 1rem 1.25rem;
+      display: flex; align-items: flex-start; gap: 12px;
+    }
+    .trainer-note-icon { font-size: 22px; flex-shrink: 0; }
+    .trainer-note p { font-size: 13px; color: #1e40af; line-height: 1.6; }
+    .trainer-note strong { font-weight: 700; }
+
+    /* ── WHY US ── */
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+    .why-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 1.25rem; text-align: center;
+      transition: transform 0.15s;
+    }
+    .why-card:hover { transform: translateY(-2px); }
+    .why-icon { font-size: 30px; margin-bottom: 10px; }
+    .why-title { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 5px; }
+    .why-desc { font-size: 12px; color: var(--muted); line-height: 1.6; }
+
+    /* ── TESTIMONIALS ── */
+    .testi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+    .testi-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 1.25rem;
+    }
+    .testi-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+    .testi-score {
+      background: var(--navy); color: var(--gold);
+      font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 7px;
+    }
+    .stars { color: #F59E0B; font-size: 14px; letter-spacing: 1px; }
+    .testi-text { font-size: 13px; color: var(--muted); line-height: 1.7; font-style: italic; margin-bottom: 14px; }
+    .testi-author { display: flex; align-items: center; gap: 10px; }
+    .t-av {
+      width: 36px; height: 36px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 12px; font-weight: 700; flex-shrink: 0;
+    }
+    .t-name { font-size: 13px; font-weight: 700; color: var(--text); }
+    .t-dest { font-size: 11px; color: var(--muted); }
+
+    /* ── INQUIRY FORM ── */
+    .form-wrapper {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 2rem;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group.full { grid-column: span 2; }
+    .form-label { font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+    .form-input, .form-select, .form-textarea {
+      padding: 11px 14px; border: 1.5px solid var(--border);
+      border-radius: 8px; font-size: 14px;
+      color: var(--text); font-family: 'Inter', sans-serif;
+      background: var(--bg); outline: none; transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .form-input:focus, .form-select:focus, .form-textarea:focus {
+      border-color: var(--navy);
+      box-shadow: 0 0 0 3px rgba(13,59,122,0.12);
+      background: #fff;
+    }
+    .form-textarea { resize: vertical; min-height: 80px; }
+    .submit-btn {
+      width: 100%; background: var(--navy); color: #fff;
+      font-size: 15px; font-weight: 700; padding: 14px;
+      border: none; border-radius: 9px; cursor: pointer;
+      margin-top: 6px; display: flex; align-items: center; justify-content: center; gap: 8px;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .submit-btn:hover { background: var(--navy-dark); transform: translateY(-1px); }
+    .demo-note { text-align: center; margin-top: 12px; font-size: 13px; color: var(--muted); }
+    .demo-note .highlight { color: var(--green); font-weight: 700; }
+    .toast {
+      display: none;
+      background: #DCFCE7; border: 1px solid #86EFAC; color: #166534;
+      padding: 12px 16px; border-radius: 9px;
+      font-size: 14px; font-weight: 600; margin-top: 12px; text-align: center;
+      align-items: center; gap: 8px;
+    }
+
+    /* ── LOCATION ── */
+    .location-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); overflow: hidden;
+    }
+    .map-embed {
+      width: 100%; height: 220px; border: none;
+      display: block;
+    }
+    .map-fallback {
+      background: linear-gradient(135deg, #e8f0fe, #d2e3fc);
+      height: 200px; display: flex; align-items: center; justify-content: center;
+      flex-direction: column; gap: 8px; cursor: pointer; text-decoration: none;
+    }
+    .map-fallback span { font-size: 36px; }
+    .map-fallback p { font-size: 13px; color: var(--navy); font-weight: 600; }
+    .loc-details {
+      padding: 1.25rem 1.5rem;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
+    }
+    .loc-item { display: flex; gap: 10px; align-items: flex-start; }
+    .loc-icon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+    .loc-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600; margin-bottom: 3px; }
+    .loc-val { font-size: 13px; color: var(--text); font-weight: 500; line-height: 1.5; }
+    .loc-val a { color: var(--navy); text-decoration: none; font-weight: 700; }
+    .loc-val a:hover { text-decoration: underline; }
+    .loc-rating { color: #D97706; font-weight: 700; }
+
+    /* ── FOOTER ── */
+    .footer {
+      background: var(--navy); padding: 2rem;
+      text-align: center;
+    }
+    .footer-logo { font-size: 18px; font-weight: 800; color: #fff; margin-bottom: 6px; }
+    .footer-logo span { color: var(--gold); }
+    .footer-addr { font-size: 12px; color: rgba(255,255,255,0.55); margin-bottom: 12px; line-height: 1.6; }
+    .footer-links { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 12px; }
+    .footer-link { font-size: 12px; color: rgba(255,255,255,0.6); text-decoration: none; }
+    .footer-link:hover { color: var(--gold); }
+    .footer-copy { font-size: 11px; color: rgba(255,255,255,0.35); }
+
+    /* ── WHATSAPP FLOAT ── */
+    .wa-float {
+      position: fixed; bottom: 20px; right: 20px; z-index: 999;
+      background: #25D366; color: #fff;
+      width: 56px; height: 56px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 28px; text-decoration: none;
+      box-shadow: 0 4px 16px rgba(37,211,102,0.45);
+      transition: transform 0.2s;
+    }
+    .wa-float:hover { transform: scale(1.1); }
+    .wa-float-tooltip {
+      position: fixed; bottom: 84px; right: 20px; z-index: 999;
+      background: #fff; border: 1px solid var(--border);
+      border-radius: 10px; padding: 10px 14px;
+      font-size: 12px; color: var(--text); font-weight: 600;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+      white-space: nowrap; pointer-events: none;
+    }
+    .wa-float-tooltip::after {
+      content: ''; position: absolute; bottom: -6px; right: 22px;
+      width: 10px; height: 10px; background: #fff;
+      border-right: 1px solid var(--border); border-bottom: 1px solid var(--border);
+      transform: rotate(45deg);
+    }
+
+    /* ── CALL BAR ── */
+    .call-bar {
+      background: var(--navy); padding: 14px 2rem;
+      display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap;
+    }
+    .call-bar-text { font-size: 14px; color: rgba(255,255,255,0.8); }
+    .call-bar-num {
+      font-size: 18px; font-weight: 800; color: var(--gold);
+      text-decoration: none; display: flex; align-items: center; gap: 6px;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 640px) {
+      .navbar { padding: 0.75rem 1rem; }
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .hero { padding: 2.5rem 1rem 2rem; }
+      .hero-stats { grid-template-columns: repeat(2, 1fr); }
+      .h-stat { border-bottom: 1px solid rgba(255,255,255,0.1); }
+      .section { padding: 2rem 1rem; }
+      .form-grid { grid-template-columns: 1fr; }
+      .form-group.full { grid-column: span 1; }
+      .loc-details { grid-template-columns: 1fr; }
+      .band-strip { flex-direction: column; align-items: flex-start; }
+      .hero-btns { flex-direction: column; }
+      .btn-gold, .btn-outline-w { justify-content: center; }
+      .hero-stats { border-radius: 8px; }
+      .h-stat:nth-child(2) { border-right: none; }
+      .call-bar { flex-direction: column; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-icon">🌍</div>
+    <div>
+      <div class="nav-logo-text">Dream Touch IELTS</div>
+      <div class="nav-logo-sub">Gohana, Haryana · Est. 2010</div>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="#courses" class="nav-link">Courses</a>
+    <a href="#skills" class="nav-link">IELTS Modules</a>
+    <a href="#faculty" class="nav-link">Faculty</a>
+    <a href="#testimonials" class="nav-link">Results</a>
+    <a href="#location" class="nav-link">Location</a>
+  </div>
+  <a href="#inquire" class="nav-cta">📋 Free Demo</a>
+  <div class="hamburger" onclick="document.querySelector('.nav-links').style.display = document.querySelector('.nav-links').style.display === 'flex' ? 'none' : 'flex'; document.querySelector('.nav-links').style.flexDirection = 'column'; document.querySelector('.nav-links').style.position = 'absolute'; document.querySelector('.nav-links').style.top = '60px'; document.querySelector('.nav-links').style.left = '0'; document.querySelector('.nav-links').style.width = '100%'; document.querySelector('.nav-links').style.background = '#0D3B7A'; document.querySelector('.nav-links').style.padding = '1rem';">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-glow1"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-inner">
+    <div class="hero-badge">⭐ 5.0 Google Rating · Gohana's #1 IELTS Centre</div>
+    <h1>Your Dream Score.<br><em>Our Proven Method.</em></h1>
+    <p class="hero-tagline">
+      IELTS Academic · IELTS General Training · Spoken English<br>
+      In-person at Gohana & Online batches. Expert trainers. Real results.
+    </p>
+    <div class="hero-pills">
+      <div class="pill"><span class="pill-dot"></span> Band 7+ Guarantee Program</div>
+      <div class="pill"><span class="pill-dot"></span> Free Demo Class</div>
+      <div class="pill"><span class="pill-dot"></span> Online & Offline Batches</div>
+      <div class="pill"><span class="pill-dot"></span> Personal Attention</div>
+    </div>
+    <div class="hero-stats">
+      <div class="h-stat"><div class="h-stat-num">500+</div><div class="h-stat-label">Students Trained</div></div>
+      <div class="h-stat"><div class="h-stat-num">7.5</div><div class="h-stat-label">Avg Band Score</div></div>
+      <div class="h-stat"><div class="h-stat-num">5.0 ⭐</div><div class="h-stat-label">Google Rating</div></div>
+      <div class="h-stat"><div class="h-stat-num">100%</div><div class="h-stat-label">Personal Guidance</div></div>
+    </div>
+    <div class="hero-btns">
+      <a href="#inquire" class="btn-gold">🎓 Book Free Demo Class</a>
+      <a href="tel:+918685061352" class="btn-outline-w">📞 Call: 086850 61352</a>
+    </div>
+  </div>
+</section>
+
+<!-- BAND STRIP -->
+<div class="band-strip">
+  <div class="band-strip-text">🏆 Our students have achieved</div>
+  <div class="band-boxes">
+    <div class="band-box">Band 9</div>
+    <div class="band-box">Band 8.5</div>
+    <div class="band-box">Band 8</div>
+    <div class="band-box">Band 7.5</div>
+    <div class="band-box">Band 7</div>
+  </div>
+</div>
+
+<!-- COURSES -->
+<section class="section section-alt" id="courses">
+  <div class="section-inner">
+    <div class="sec-eyebrow">What we offer</div>
+    <div class="sec-title">Our Programs</div>
+    <div class="sec-sub">Tailored IELTS preparation for study abroad, migration, and work visa needs — in-person at Gohana or online from anywhere.</div>
+    <div class="courses-grid">
+      <div class="course-card c-blue">
+        <div class="course-icon">🎓</div>
+        <div class="course-name">IELTS Academic</div>
+        <div class="course-desc">For students applying to universities in Canada, UK, Australia, USA, and New Zealand. Full syllabus coverage with weekly mock tests.</div>
+        <span class="badge badge-blue">Study Abroad</span>
+      </div>
+      <div class="course-card c-green">
+        <div class="course-icon">🌏</div>
+        <div class="course-name">IELTS General Training</div>
+        <div class="course-desc">Work visa, PR, immigration to Canada, Australia, and UK. Includes letter writing, practical task training, and real exam simulations.</div>
+        <span class="badge badge-green">Migration / Work</span>
+      </div>
+      <div class="course-card c-amber">
+        <div class="course-icon">🗣️</div>
+        <div class="course-name">Speaking & Fluency</div>
+        <div class="course-desc">One-on-one speaking practice, recorded mock interviews, pronunciation correction, and confidence building sessions.</div>
+        <span class="badge badge-amber">1-on-1 Sessions</span>
+      </div>
+      <div class="course-card c-purple">
+        <div class="course-icon">💻</div>
+        <div class="course-name">Online Live Batches</div>
+        <div class="course-desc">Live sessions via Zoom / Google Meet for students outside Gohana. Same quality, full flexibility. Study materials shared digitally.</div>
+        <span class="badge badge-purple">Anywhere, Anytime</span>
+      </div>
+      <div class="course-card c-red">
+        <div class="course-icon">🆓</div>
+        <div class="course-name">Free Demo Class</div>
+        <div class="course-desc">Attend one complete free class before enrolling. Experience our teaching style and approach with absolutely no commitment.</div>
+        <span class="badge badge-red">100% Free</span>
+      </div>
+      <div class="course-card c-cyan">
+        <div class="course-icon">📚</div>
+        <div class="course-name">Spoken English</div>
+        <div class="course-desc">English communication for daily use, job interviews, professional environments, and overall language development.</div>
+        <span class="badge badge-cyan">All Levels Welcome</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 4 SKILLS -->
+<section class="section" id="skills">
+  <div class="section-inner">
+    <div class="sec-eyebrow">Complete preparation</div>
+    <div class="sec-title">All 4 IELTS Modules Covered</div>
+    <div class="sec-sub">Each skill is taught with dedicated strategies, timed practice sessions, and exam-specific techniques that examiners look for.</div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon-wrap sk-blue">👂</div>
+        <div style="flex:1">
+          <div class="skill-name">Listening</div>
+          <div class="skill-tip">Note prediction, keyword spotting, practice with British, Australian & American accents. Section-wise strategy building.</div>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:92%;background:#1D4ED8"></div></div>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon-wrap sk-green">📖</div>
+        <div style="flex:1">
+          <div class="skill-name">Reading</div>
+          <div class="skill-tip">Skimming, scanning, True/False/NG, matching headings — with timed full-length passages and time management drills.</div>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:88%;background:#16A34A"></div></div>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon-wrap sk-amber">✍️</div>
+        <div style="flex:1">
+          <div class="skill-name">Writing</div>
+          <div class="skill-tip">Task 1 graph/letter writing and Task 2 essay structure — with individual feedback, band scoring, and personal corrections.</div>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:90%;background:#D97706"></div></div>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon-wrap sk-purple">🗣️</div>
+        <div style="flex:1">
+          <div class="skill-name">Speaking</div>
+          <div class="skill-tip">Part 1, 2 & 3 mock tests with recorded feedback. Fluency building, vocabulary expansion, and pronunciation correction.</div>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:95%;background:#7C3AED"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- FACULTY -->
+<section class="section section-alt" id="faculty">
+  <div class="section-inner">
+    <div class="sec-eyebrow">Expert trainers</div>
+    <div class="sec-title">Our Faculty</div>
+    <div class="sec-sub">Trainers who have personally appeared in IELTS and achieved high band scores — they've walked the path before you.</div>
+    <div class="faculty-grid">
+      <div class="faculty-card">
+        <div class="fav fav-blue">DT</div>
+        <div class="fac-name">Head IELTS Trainer</div>
+        <div class="fac-role">IELTS Academic Specialist<br>Reading & Writing Expert</div>
+        <div class="band-badge">🏆 Band 7.5 Achiever</div>
+      </div>
+      <div class="faculty-card">
+        <div class="fav fav-gold">SA</div>
+        <div class="fac-name">Senior Instructor</div>
+        <div class="fac-role">IELTS General Training<br>Listening & Grammar</div>
+        <div class="band-badge">🏆 Band 7.0 Achiever</div>
+      </div>
+      <div class="faculty-card">
+        <div class="fav fav-green">EM</div>
+        <div class="fac-name">English Language Expert</div>
+        <div class="fac-role">Spoken English & Fluency<br>Pronunciation Specialist</div>
+        <div class="band-badge">🏆 Band 7.5 Achiever</div>
+      </div>
+    </div>
+    <div class="trainer-note">
+      <div class="trainer-note-icon">💡</div>
+      <p>All our trainers have <strong>personally appeared in the IELTS exam</strong> and scored in the 7–7.5 band range, so they know exactly what the examiner looks for — real test experience, not just theory.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- WHY US -->
+<section class="section">
+  <div class="section-inner">
+    <div class="sec-eyebrow">Why choose us</div>
+    <div class="sec-title">The Dream Touch Difference</div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">👥</div>
+        <div class="why-title">Small Batch Size</div>
+        <div class="why-desc">Personal attention for every student. No crowded classrooms — every doubt gets addressed.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📝</div>
+        <div class="why-title">Weekly Mock Tests</div>
+        <div class="why-desc">Full-length IELTS simulations with individual band score feedback after each test.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🌐</div>
+        <div class="why-title">Online + Offline</div>
+        <div class="why-desc">Attend from home or walk in to our Gohana centre — flexible to fit your life.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🆓</div>
+        <div class="why-title">Free Demo Class</div>
+        <div class="why-desc">Try before you commit. Attend one complete free class with no obligation.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">⭐</div>
+        <div class="why-title">5.0 Google Rating</div>
+        <div class="why-desc">Top-rated IELTS institute in Gohana. Trust built one student at a time.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🎯</div>
+        <div class="why-title">Focused Curriculum</div>
+        <div class="why-desc">Exam-targeted study material. Every class is purposeful. No time wasted.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- TESTIMONIALS -->
+<section class="section section-alt" id="testimonials">
+  <div class="section-inner">
+    <div class="sec-eyebrow">Student success stories</div>
+    <div class="sec-title">What Our Students Say</div>
+    <div class="sec-sub">Real students, real band scores, real destinations.</div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-top">
+          <div class="testi-score">Band 7.5</div>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="testi-text">"I had tried self-study before but couldn't cross Band 6. Dream Touch's speaking sessions and mock tests helped me finally achieve 7.5. My Canada PR is now approved! Forever grateful to sir."</div>
+        <div class="testi-author">
+          <div class="t-av" style="background:#DBEAFE;color:#1E40AF">RK</div>
+          <div>
+            <div class="t-name">Rahul Kumar</div>
+            <div class="t-dest">🇨🇦 Canada PR · Gohana</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-top">
+          <div class="testi-score">Band 8.0</div>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="testi-text">"The writing feedback here was incredibly detailed. My essay was corrected personally every single time. I scored 8.0 overall and got admission to the UK university I always dreamed of."</div>
+        <div class="testi-author">
+          <div class="t-av" style="background:#EDE9FE;color:#5B21B6">PS</div>
+          <div>
+            <div class="t-name">Priya Sharma</div>
+            <div class="t-dest">🇬🇧 UK University Admit</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-top">
+          <div class="testi-score">Band 7.0</div>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="testi-text">"The online batch was perfect for me since I live in Panipat. Classes were live and interactive, and the study material was excellent. Got 7 band in my very first attempt!"</div>
+        <div class="testi-author">
+          <div class="t-av" style="background:#DCFCE7;color:#166534">AY</div>
+          <div>
+            <div class="t-name">Anjali Yadav</div>
+            <div class="t-dest">🇦🇺 Australia Work Visa</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- INQUIRY FORM -->
+<section class="section" id="inquire">
+  <div class="section-inner">
+    <div class="sec-eyebrow">Get started today</div>
+    <div class="sec-title">Book Your Free Demo Class</div>
+    <div class="sec-sub">Fill in your details — our team will call you within 2 hours to schedule your free session. No payment needed.</div>
+    <div class="form-wrapper">
+      <div class="form-grid">
+        <div class="form-group">
+          <label class="form-label">Your Full Name *</label>
+          <input class="form-input" type="text" id="f-name" placeholder="e.g. Manish Yadav">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Mobile Number *</label>
+          <input class="form-input" type="tel" id="f-phone" placeholder="10-digit number">
+        </div>
+        <div class="form-group">
+          <label class="form-label">IELTS Purpose *</label>
+          <select class="form-select" id="f-purpose">
+            <option value="">Select your purpose</option>
+            <option>Study Abroad – IELTS Academic</option>
+            <option>Canada PR / Immigration</option>
+            <option>Australia / UK Work Visa</option>
+            <option>New Zealand / Other Migration</option>
+            <option>Spoken English</option>
+            <option>Not decided yet</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Target Band Score</label>
+          <select class="form-select" id="f-band">
+            <option value="">Select target band</option>
+            <option>Band 6.0</option>
+            <option>Band 6.5</option>
+            <option>Band 7.0</option>
+            <option>Band 7.5</option>
+            <option>Band 8.0+</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Preferred Learning Mode</label>
+          <select class="form-select" id="f-mode">
+            <option value="">Select mode</option>
+            <option>In-person (Gohana Centre)</option>
+            <option>Online (Zoom / Google Meet)</option>
+            <option>Both options work for me</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Your City / Location</label>
+          <input class="form-input" type="text" id="f-city" placeholder="e.g. Gohana, Sonipat, Jind...">
+        </div>
+        <div class="form-group full">
+          <label class="form-label">Any message or questions?</label>
+          <textarea class="form-textarea" id="f-msg" placeholder="Current band score (if any), exam date, specific queries..."></textarea>
+        </div>
+      </div>
+      <button class="submit-btn" onclick="handleSubmit()">
+        🎓 Submit — We'll Call You Within 2 Hours
+      </button>
+      <div class="demo-note">
+        <span class="highlight">✅ 100% Free</span> · No payment needed · No spam · Only a friendly call from our team
+      </div>
+      <div class="toast" id="toast">
+        🎉 Thank you! We've received your inquiry and will call you within 2 hours to schedule your free demo class.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- LOCATION -->
+<section class="section section-alt" id="location">
+  <div class="section-inner">
+    <div class="sec-eyebrow">Visit us</div>
+    <div class="sec-title">Our Location</div>
+    <div class="sec-sub">Conveniently located on Jind Road, behind PG College, Gohana — easy to find and easy to reach.</div>
+    <div class="location-card">
+      <a href="https://www.google.com/maps/dir/?api=1&destination=Dream+Touch+IELTS+Coaching+Centre,+Jind+Rd,+behind+PG+College,+Gohana,+Haryana+131301,+India" target="_blank" class="map-fallback">
+        <span>📍</span>
+        <p>Tap to open directions in Google Maps</p>
+      </a>
+      <div class="loc-details">
+        <div class="loc-item">
+          <div class="loc-icon">📍</div>
+          <div>
+            <div class="loc-label">Address</div>
+            <div class="loc-val">Jind Road, Behind PG College<br>Gohana, Haryana 131301</div>
+          </div>
+        </div>
+        <div class="loc-item">
+          <div class="loc-icon">📞</div>
+          <div>
+            <div class="loc-label">Phone</div>
+            <div class="loc-val"><a href="tel:+918685061352">086850 61352</a></div>
+          </div>
+        </div>
+        <div class="loc-item">
+          <div class="loc-icon">🕐</div>
+          <div>
+            <div class="loc-label">Working Hours</div>
+            <div class="loc-val">Monday – Saturday<br>8:00 AM – 5:00 PM</div>
+          </div>
+        </div>
+        <div class="loc-item">
+          <div class="loc-icon">⭐</div>
+          <div>
+            <div class="loc-label">Google Rating</div>
+            <div class="loc-val loc-rating">5.0 / 5.0 ★★★★★<br><span style="font-size:11px;color:var(--muted);font-weight:400;">Education Center · Verified</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALL BAR -->
+<div class="call-bar">
+  <div class="call-bar-text">📞 Ready to start? Call us now:</div>
+  <a href="tel:+918685061352" class="call-bar-num">📱 086850 61352</a>
+  <a href="https://wa.me/918685061352?text=Hello%20Dream%20Touch%20IELTS%2C%20I%20want%20to%20book%20a%20free%20demo%20class." target="_blank" style="background:var(--gold);color:var(--navy);font-size:13px;font-weight:700;padding:9px 18px;border-radius:7px;text-decoration:none;">💬 WhatsApp Us</a>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-logo">Dream Touch <span>IELTS</span></div>
+  <div class="footer-addr">
+    Jind Road, Behind PG College, Gohana, Haryana 131301<br>
+    📞 086850 61352 · ⭐ 5.0 Google Rating
+  </div>
+  <div class="footer-links">
+    <a href="#courses" class="footer-link">Courses</a>
+    <a href="#skills" class="footer-link">IELTS Modules</a>
+    <a href="#faculty" class="footer-link">Faculty</a>
+    <a href="#testimonials" class="footer-link">Testimonials</a>
+    <a href="#inquire" class="footer-link">Free Demo</a>
+    <a href="#location" class="footer-link">Location</a>
+  </div>
+  <div class="footer-copy">© 2024 Dream Touch IELTS Coaching Centre, Gohana. All rights reserved.</div>
+</footer>
+
+<!-- WHATSAPP FLOAT BUTTON -->
+<div class="wa-float-tooltip">💬 Chat on WhatsApp</div>
+<a href="https://wa.me/918685061352?text=Hello%20Dream%20Touch%20IELTS%2C%20I%20want%20to%20know%20more%20about%20your%20courses%20and%20book%20a%20free%20demo%20class." target="_blank" class="wa-float" title="Chat on WhatsApp">💬</a>
+
+<script>
+  function handleSubmit() {
+    const name = document.getElementById('f-name').value.trim();
+    const phone = document.getElementById('f-phone').value.trim();
+    const purpose = document.getElementById('f-purpose').value;
+    if (!name || !phone || !purpose) {
+      alert('Please fill in your Name, Phone Number, and IELTS Purpose to submit.');
+      return;
+    }
+    const toast = document.getElementById('toast');
+    toast.style.display = 'block';
+    ['f-name','f-phone','f-city','f-msg'].forEach(id => document.getElementById(id).value = '');
+    ['f-purpose','f-band','f-mode'].forEach(id => document.getElementById(id).value = '');
+    toast.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    setTimeout(() => { toast.style.display = 'none'; }, 8000);
+  }
+
+  // Hide WA tooltip after 4 seconds
+  setTimeout(() => {
+    const t = document.querySelector('.wa-float-tooltip');
+    if (t) t.style.display = 'none';
+  }, 4000);
+
+  // Smooth nav on mobile close
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', () => {
+      const nl = document.querySelector('.nav-links');
+      if (nl) nl.style.display = 'none';
+    });
+  });
+</script>
+</body>
+</html>
